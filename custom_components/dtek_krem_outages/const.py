@@ -18,9 +18,9 @@ SITE_AJAX_PATH: Final = "/ua/ajax"
 SITE_REFERER_PATH: Final = "/ua/shutdowns"
 CSRF_COOKIE: Final = "_csrf-dtek-krem"
 # Backup source: a public mirror of the same ``fact``/``preset`` objects,
-# refreshed every ~5 minutes (https://github.com/Baskerville42/outage-data-ua).
+# refreshed every ~5 minutes (https://github.com/uapowerguardkit/outage-data-ua).
 MIRROR_URL: Final = (
-    "https://raw.githubusercontent.com/Baskerville42/outage-data-ua/main/data/"
+    "https://raw.githubusercontent.com/uapowerguardkit/outage-data-ua/main/data/"
     "kyiv-region.json"
 )
 API_TIMEOUT: Final = 20

@@ -44,7 +44,7 @@ Screenshots are from a Home Assistant instance with the Ukrainian UI.
 | Source | What | When |
 |---|---|---|
 | [dtek-krem.com.ua](https://www.dtek-krem.com.ua/ua/shutdowns) | Houses of your street with their group and current outage, the actual schedule (`fact`), the weekly schedule (`preset`) and the flags telling what of it the page shows | Every update |
-| [Baskerville42/outage-data-ua](https://github.com/Baskerville42/outage-data-ua) (public mirror of the same `fact`/`preset`, updated about every 5 min) | Schedule only, no address data | Only when DTEK fails, and only if its version is newer; always for an entry without an address |
+| [uapowerguardkit/outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua) (public mirror of the same `fact`/`preset`, updated about every 5 min) | Schedule only, no address data | Only when DTEK fails, and only if its version is newer; always for an entry without an address |
 
 The DTEK pages are behind an anti-bot JavaScript challenge, but the endpoint the shutdowns page loads its data from (`POST /ua/ajax`) is not. The integration uses that endpoint like the page does: with the site's CSRF token, one request per entry per update and an honest User-Agent. It sends the version it already has, and DTEK includes the schedule only when there is a newer one, so most answers are a few kilobytes. The integration does not get around the anti-bot challenge and does not pretend to be a browser.
 
@@ -541,7 +541,7 @@ Two more Home Assistant integrations cover DTEK KREM. The comparison is based on
 | Operators | DTEK KREM | DTEK OEM, KREM, DNEM, KEM | DTEK DNEM, KEM, KREM, OEM |
 | How it gets the data | `POST /ua/ajax` with the CSRF token from the cookie, honest User-Agent | Loads the `/ua/shutdowns` page with `curl_cffi`, which imitates Chrome (TLS fingerprint, headers), then `/ua/ajax` | Loads the `/ua/shutdowns` page with `aiohttp` and a browser User-Agent, then `/ua/ajax` |
 | Third-party dependencies | none | `curl_cffi` | none |
-| Backup source | Baskerville42 mirror | none | none |
+| Backup source | uapowerguardkit mirror | none | none |
 | Hourly schedule of the group | yes, 7 days of history | yes, 8 days ahead | no, only outages at the address |
 | Weekly schedule of possible outages | yes, when DTEK shows it | yes, when DTEK shows it | no |
 | Outages at the address | kind, reason, start, estimated restoration; past ones in the calendar for 7 days | kind, description, start, end | reason, next outage, restoration |
@@ -586,7 +586,7 @@ Deliberately left out:
 
 ## Attribution
 
-Outage data is provided by DTEK Kyiv Regional Electric Networks; every entity carries the attribution `Data provided by DTEK Kyiv Regional Electric Networks`. The backup copy comes from [Baskerville42/outage-data-ua](https://github.com/Baskerville42/outage-data-ua).
+Outage data is provided by DTEK Kyiv Regional Electric Networks; every entity carries the attribution `Data provided by DTEK Kyiv Regional Electric Networks`. The backup copy comes from [uapowerguardkit/outage-data-ua](https://github.com/uapowerguardkit/outage-data-ua).
 
 ## Releases
 

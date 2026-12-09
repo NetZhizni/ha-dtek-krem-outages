@@ -51,7 +51,7 @@
       },
       "unreachable": {
         "title": "DTEK is unavailable",
-        "description": "The list of settlements could not be loaded from DTEK. Try again later, or follow a group without an address: the schedule then comes from the public mirror github.com/Baskerville42/outage-data-ua, and the address data (group detection, outages at the address) is not available. The address can be added later with Reconfigure.",
+        "description": "The list of settlements could not be loaded from DTEK. Try again later, or follow a group without an address: the schedule then comes from the public mirror github.com/uapowerguardkit/outage-data-ua, and the address data (group detection, outages at the address) is not available. The address can be added later with Reconfigure.",
         "menu_options": {
           "user": "Try again",
           "group_only": "Follow a group without an address"
@@ -105,7 +105,7 @@
           "update_interval": "Minutes between requests to DTEK (at least 2).",
           "warn_before_start": "Tick how long before a scheduled outage to send the \"outage_warning\" event, and before a possible outage \"possible_outage_warning\". Nothing ticked turns it off.",
           "warn_before_end": "Tick how long before a scheduled outage ends to send the \"outage_end_warning\" event. Nothing ticked turns it off.",
-          "use_mirror": "When DTEK can't be reached, take the schedule from the public mirror github.com/Baskerville42/outage-data-ua.",
+          "use_mirror": "When DTEK can't be reached, take the schedule from the public mirror github.com/uapowerguardkit/outage-data-ua.",
           "show_possible": "Fill days without an actual schedule with the weekly schedule of possible outages, while DTEK shows that schedule on its website.",
           "groups_mode": "What the sensors, events, warnings and the \"Outages\" calendar follow when DTEK lists several groups for the house. What already happened is not rewritten.",
           "excluded_groups": "Groups DTEK lists for the house that are not followed, e.g. when you know your entrance is on the main group.",

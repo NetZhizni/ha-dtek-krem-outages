@@ -3,6 +3,11 @@
 All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.2.1] - 2026-12-11
+
+### Changed
+- The public mirror moved from `Baskerville42/outage-data-ua` to `uapowerguardkit/outage-data-ua`, and the integration now takes the backup schedule from the new address. It is the same repository with the same data, so there is nothing to set up again. The setup, the options and both READMEs name the new address ([#1](https://github.com/NetZhizni/ha-dtek-krem-outages/pull/1)).
+
 ## [0.2.0] - 2026-10-31
 
 Two changes break what worked before: the main group no longer changes by itself (Repairs offers the change instead), and the `last_verified_at` attribute is gone.
